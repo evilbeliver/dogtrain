@@ -1,50 +1,54 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+SYNC IMPACT REPORT - 2026-01-08
+=================================
+Version Change: NONE → 1.0.0 (Initial ratification)
+
+Modified Principles:
+- Initial creation with 3 core principles for static web app
+
+Added Sections:
+- I. Static-First Architecture
+- II. Performance & Accessibility
+- III. Content-Driven Development
+- Deployment Standards
+- Governance
+
+Removed Sections: NONE (Initial version)
+
+Templates Status:
+✅ plan-template.md - Reviewed, compatible
+✅ spec-template.md - Reviewed, compatible
+✅ tasks-template.md - Reviewed, compatible
+
+Follow-up TODOs: NONE
+=================================
+-->
+
+# Static Web App Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Static-First Architecture
+All content and functionality MUST be pre-generated at build time whenever possible. Dynamic client-side features are permitted only when static generation is technically infeasible. Pages MUST be deliverable as static HTML, CSS, and JavaScript files.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+**Rationale**: Static files provide maximum performance, security, and deployment simplicity. Build-time generation ensures predictable output and eliminates runtime dependencies.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### II. Performance & Accessibility
+Every page MUST be accessible (WCAG 2.1 AA minimum) and performant (Core Web Vitals: LCP <2.5s, FID <100ms, CLS <0.1). Assets MUST be optimized (images compressed, CSS/JS minified). Mobile-first responsive design is mandatory.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+**Rationale**: Static web apps succeed by delivering fast, inclusive experiences across all devices and network conditions.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. Content-Driven Development
+Content structure MUST be defined before implementation. Changes to site structure or navigation require documentation updates first. All pages MUST have clear purpose and user value.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+**Rationale**: Static sites are content delivery systems. Well-defined content structure prevents unnecessary rebuilds and technical debt.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Deployment Standards
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Deployments MUST be automated via CI/CD pipeline. Build artifacts MUST be version-controlled or stored with deployment metadata. Rollback capability is mandatory. HTTPS is required for all production deployments.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all development practices. All changes MUST comply with these principles. Amendments require documentation of rationale and migration path. Version updates follow semantic versioning: MAJOR for principle changes, MINOR for new sections, PATCH for clarifications.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-08 | **Last Amended**: 2026-01-08
